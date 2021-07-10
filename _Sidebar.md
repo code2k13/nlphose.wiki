@@ -1,6 +1,6 @@
 ### [Introduction](https://github.com/code2k13/nlphose/wiki)
 
-### Installing
+### [Installing](https://github.com/code2k13/nlphose/wiki/Installing)
 
 ### QuickStart
 
