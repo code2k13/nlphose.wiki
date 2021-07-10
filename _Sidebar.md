@@ -1,5 +1,7 @@
 ### Introduction
 
+### Installing
+
 ### QuickStart
 
 ### High Level Design
@@ -24,3 +26,7 @@
 * File
 * Stdin
 
+### Monitoring Performance
+
+
+### Extending
