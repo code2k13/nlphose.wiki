@@ -1,4 +1,4 @@
-### Introduction
+### [Introduction](https://github.com/code2k13/nlphose/wiki)
 
 ### Installing
 
