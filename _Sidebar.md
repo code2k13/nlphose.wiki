@@ -12,7 +12,7 @@
 
 ### Sources
 * [File Source](https://github.com/code2k13/nlphose/wiki/File-Source)
-* Twitter Source
+* [Twitter Source](https://github.com/code2k13/nlphose/wiki/Twitter-Source)
 
 ### Processors
 * Sentiment Analysis (AFINN)
