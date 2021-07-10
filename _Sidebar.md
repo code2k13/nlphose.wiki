@@ -4,14 +4,14 @@
 
 ### [QuickStart](https://github.com/code2k13/nlphose/wiki/Quickstart)
 
-### Using GUI Query Builder
+### [Using GUI Pipeline Builder](https://github.com/code2k13/nlphose/wiki/GUI-Query-Builder)
 
-### High Level Design
+### [Architecture](https://github.com/code2k13/nlphose/wiki/Architecture-of-nlphose)
 
-### Sources,Processors and Sinks
+### [Sources, Processors and Sinks](https://github.com/code2k13/nlphose/wiki/Sources,-Processors-and-Sinks)
 
 ### Sources
-* File Source
+* [File Source](https://github.com/code2k13/nlphose/wiki/File-Source)
 * Twitter Source
 
 ### Processors
