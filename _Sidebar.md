@@ -4,6 +4,8 @@
 
 ### QuickStart
 
+### Using GUI Query Builder
+
 ### High Level Design
 
 ### Sources,Processors and Sinks
