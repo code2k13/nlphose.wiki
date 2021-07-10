@@ -1,16 +1,16 @@
-## Introduction
+### Introduction
 
-## QuickStart
+### QuickStart
 
-## High Level Design
+### High Level Design
 
-## Sources,Processors and Sinks
+### Sources,Processors and Sinks
 
-## Sources
+### Sources
 * File Source
 * Twitter Source
 
-## Processors
+### Processors
 * Sentiment Analysis (AFINN)
 * NER (Spacy)
 * Languange Identification (FastText)
@@ -19,7 +19,7 @@
 * Question Answering (Transformers)
 * Zero shot Classification (Transformers)
 
-## Sinks
+### Sinks
 * SQlite 
 * File
 * Stdin
