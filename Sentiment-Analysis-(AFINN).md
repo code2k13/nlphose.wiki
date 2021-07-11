@@ -3,7 +3,7 @@ The *'senti.py'* script performs sentiment analysis using the [AFINN technique](
 Example usage:
 
 ```shell
-./file2json.py -n 3 abc.txt |\
+./file2json.py -n 3 1342-0.txt |\
 ./senti.py  
 ```
 
