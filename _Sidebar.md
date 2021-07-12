@@ -20,7 +20,7 @@
 * [Language Identification (FastText)](https://github.com/code2k13/nlphose/wiki/Language-Identification)
 * [Chunking (NLTK)](https://github.com/code2k13/nlphose/wiki/Chunking)
 * [Sentiment Analysis (Transformers)](https://github.com/code2k13/nlphose/wiki/Sentiment-Analysis-(Transformers))
-* Question Answering (Transformers)
+* [Question Answering (Transformers)](https://github.com/code2k13/nlphose/wiki/Question-Answering)
 * Zero shot Classification (Transformers)
 
 ### Sinks
