@@ -16,7 +16,7 @@
 
 ### Processors
 * [Sentiment Analysis (AFINN)](https://github.com/code2k13/nlphose/wiki/Sentiment-Analysis-(AFINN))
-* NER (Spacy)
+* [NER (Spacy)](https://github.com/code2k13/nlphose/wiki/Name-Entity-Recognition)
 * Languange Identification (FastText)
 * Chunking (NLTK)
 * Sentiment Analysis (Transformers)
