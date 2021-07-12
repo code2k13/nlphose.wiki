@@ -8,8 +8,6 @@
 
 ### [Architecture](https://github.com/code2k13/nlphose/wiki/Architecture-of-nlphose)
 
-### [Sources, Processors and Sinks](https://github.com/code2k13/nlphose/wiki/Sources,-Processors-and-Sinks)
-
 ### Sources
 * [File Source](https://github.com/code2k13/nlphose/wiki/File-Source)
 * [Twitter Source](https://github.com/code2k13/nlphose/wiki/Twitter-Source)
