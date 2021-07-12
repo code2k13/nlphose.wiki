@@ -21,7 +21,7 @@
 * [Chunking (NLTK)](https://github.com/code2k13/nlphose/wiki/Chunking)
 * [Sentiment Analysis (Transformers)](https://github.com/code2k13/nlphose/wiki/Sentiment-Analysis-(Transformers))
 * [Question Answering (Transformers)](https://github.com/code2k13/nlphose/wiki/Question-Answering)
-* Zero shot Classification (Transformers)
+* [Zero shot Classification (Transformers)](https://github.com/code2k13/nlphose/wiki/Zero-Shot-Classification)
 
 ### Sinks
 * SQlite 
