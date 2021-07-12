@@ -1,4 +1,4 @@
-Nlphose enables creation of complex NLP pipelines in seconds using a set of simple command line tools. You can perform multiple operation on text like NER, Sentiment Analysis, Chunking, Language Identification, Q&A, 0-shot Classification and more by executing a single command in the terminal. It works on   on static files or as well as stream of text.
+Nlphose enables creation of complex NLP pipelines in seconds using a set of simple command line tools. You can perform multiple operation on text like NER, Sentiment Analysis, Chunking, Language Identification, Q&A, 0-shot Classification and more by executing a single command in the terminal. It works on static files or as well as stream of text.
 
 Here is a gif illustrating what it can do :
 
