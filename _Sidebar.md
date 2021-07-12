@@ -19,7 +19,7 @@
 * [NER (Spacy)](https://github.com/code2k13/nlphose/wiki/Name-Entity-Recognition)
 * [Language Identification (FastText)](https://github.com/code2k13/nlphose/wiki/Language-Identification)
 * [Chunking (NLTK)](https://github.com/code2k13/nlphose/wiki/Chunking)
-* Sentiment Analysis (Transformers)
+* [Sentiment Analysis (Transformers)](https://github.com/code2k13/nlphose/wiki/Sentiment-Analysis-(Transformers))
 * Question Answering (Transformers)
 * Zero shot Classification (Transformers)
 
