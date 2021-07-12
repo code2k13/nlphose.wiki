@@ -17,8 +17,8 @@
 ### Processors
 * [Sentiment Analysis (AFINN)](https://github.com/code2k13/nlphose/wiki/Sentiment-Analysis-(AFINN))
 * [NER (Spacy)](https://github.com/code2k13/nlphose/wiki/Name-Entity-Recognition)
-* Languange Identification (FastText)
-* Chunking (NLTK)
+* Language Identification (FastText)
+* [Chunking (NLTK)](https://github.com/code2k13/nlphose/wiki/Chunking)
 * Sentiment Analysis (Transformers)
 * Question Answering (Transformers)
 * Zero shot Classification (Transformers)
