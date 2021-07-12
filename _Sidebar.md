@@ -26,6 +26,8 @@
 * File
 * Stdin
 
+### [Stopping the Pipeline](https://github.com/code2k13/nlphose/wiki/Stopping-the-pipeline)
+
 ### [Monitoring Performance](https://github.com/code2k13/nlphose/wiki/Monitoring-Progress)
 
 
