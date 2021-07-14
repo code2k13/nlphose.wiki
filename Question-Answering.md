@@ -17,7 +17,7 @@ Currently only 'English' language is supported. To speed up computation a GPU ca
 Sample usage:
 
 ```shell
-./file2json.py -n 1 1342-0.txt |\
+./file2json.py -n 1 data/1342-0.txt |\
 ./xformer.py --pipeline question-answering --param 'what did he eat ?' |\
 jq 'if (.xfrmr_question_answering.score) > 0.80 then . else empty end'
 ```
