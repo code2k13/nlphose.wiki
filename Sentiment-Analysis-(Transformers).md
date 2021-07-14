@@ -4,9 +4,12 @@ The *'xformer.py'* is capable of performing multiple tasks on nlphose compliant 
 
 
 
-Sample usage:
+Sample usage, say we want to get all positive sentences in a text file:
 
 ```shell
+./file2json.py -n 3 data/1342-0.txt |\
+./xformer.py --pipeline sentiment-analysis |\
+jq 'if (.xfrmr_sentiment_analysis[0].label) == "POSITIVE" then .text else empty  end'
 
 ```
 
