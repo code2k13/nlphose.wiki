@@ -22,7 +22,7 @@
 * [Zero shot Classification (Transformers)](https://github.com/code2k13/nlphose/wiki/Zero-Shot-Classification)
 
 ### Sinks
-* File
+* [File](https://github.com/code2k13/nlphose/wiki/File-Sink)
 * [Elasticsearch](https://github.com/code2k13/nlphose/wiki/Elasticsearch-Sink)
 
  
