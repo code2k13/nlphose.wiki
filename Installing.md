@@ -5,6 +5,12 @@ Simply run following command
 docker run --rm -it code2k13/nlphose:latest
 ```
 
+📝 To process data from your local files, you will have to mount them as a volume on your container, as shown below:
+
+```shell
+docker run  -v /home/data:/usr/src/app/nlphose/scripts/data  --rm -it code2k13/nlphose:latest
+```
+
 then start [running examples](https://github.com/code2k13/nlphose/wiki/Quickstart)
 
 ### Installing and running without Docker
