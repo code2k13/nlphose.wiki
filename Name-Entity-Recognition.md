@@ -3,7 +3,7 @@ The *'entity.py'* scripts performs NER (Named Entity Recognition) using [Spacy](
 Given below is sample usage of the script
 
 ```shell
-./file2json.py -n 3 1342-0.txt |\
+./file2json.py -n 3 data/1342-0.txt |\
 ./entity.py
 ```
 
