@@ -13,7 +13,7 @@ Currently only 'English' language is supported. To speed up computation a GPU ca
 Sample usage:
 
 ```shell
-./file2json.py -n 1 1342-0.txt |\
+./file2json.py -n 1 data/1342-0.txt |\
 ./xformer.py --pipeline zero-shot-classification --param 'sad#happy#angry'
 ```
 > In the above example we are also using *'jq'* to filter the output JSON records to only include where the score is high.
