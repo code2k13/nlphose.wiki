@@ -3,7 +3,7 @@ The *'lang.py'* script performs language identification using [FastText](https:/
 
 Sample usage:
 ```shell
-./file2json.py -n 3 1342-0.txt |\
+./file2json.py -n 3 data/1342-0.txt |\
 ./lang.py
 ```
 
