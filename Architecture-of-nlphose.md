@@ -13,7 +13,7 @@ All nlphose scripts can be categorized into one of the following categories:
 ### Sources 
 These are scripts that read external text data and output nlphose compliant JSON format on *stdout*. Writing a new source is as easy as writing a Python (or any other language program) that reads text from some place and keeps streaming nlphose compliant JSON records on *stdout*. Currently nlphose comes with two sources:
 * [File Source](https://github.com/code2k13/nlphose/wiki/File-Source) 
-* [Twitter Source](https://github.com/code2k13/nlphose/wiki/Twitter-Source).
+* [Twitter Source](https://github.com/code2k13/nlphose/wiki/Twitter-Source)
 
 ### Processors
 These are scripts that read output of the 'Sources' and perform specific NLP task on it. Every source script receives different parameters depending upon the task performed by the script. They read nlphose compliant JSON line by line from *stdin*, perform some NLP task, add new fields to the JSON and write this JSON to *stdout*. It is easy to write your own processor, if any one from the below list does not suit your needs:
@@ -30,8 +30,8 @@ These are scripts that read output of the 'Sources' and perform specific NLP tas
 
 ### Sinks
 These are scripts that save output of a nlphose pipeline to persistent location. These scripts should be only at the end of a pipeline. Currently only one script can be used at a time. Following sinks are available as of now:
-* File sink
-* Sqlite sink
+* [File sink](https://github.com/code2k13/nlphose/wiki/File-Sink)
+* [Elasticsearch sink](https://github.com/code2k13/nlphose/wiki/Elasticsearch-Sink)
 
 Writing a custom sinks is also easy. It just needs to be a program that reads JSON record line by line from  *'stdin'* and writes it to a desired destination (Database, Hadoop cluster, ElasticSearch , anything)
 
