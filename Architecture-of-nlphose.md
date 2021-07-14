@@ -37,12 +37,12 @@ Writing a custom sinks is also easy. It just needs to be a program that reads JS
 
 
 
-### nlphose Compliant JSON format
+### nlphose Compliant JSON format 
 
 There are two basic rules for creating nlphose compliant JSON format:
 
 * At the bare minimum the JSON fed to any script should have an *"id"* and *"text"* attributes
-* The JSON should not contain any newlines (one JSON record per line). All the scripts treat a newline character on stdin as a end of JSON record.
+* The JSON should not contain any newlines (one JSON record per line, aka   [Line Delimited JSON](https://en.wikipedia.org/wiki/JSON_streaming) ). All the scripts treat a newline character on stdin as a end of JSON record.
 
 Examples of nlphose Compliant JSON format:
 
