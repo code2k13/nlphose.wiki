@@ -3,7 +3,7 @@ The *'senti.py'* script performs sentiment analysis using the [AFINN technique](
 Example usage:
 
 ```shell
-./file2json.py -n 3 1342-0.txt |\
+./file2json.py -n 3 data/1342-0.txt |\
 ./senti.py  
 ```
 
@@ -20,7 +20,7 @@ It generates output which is similar to :
 
 It is also possible to filter JSON records based on "afinn_score" using [jq](https://github.com/code2k13/nlphose/wiki/jq-:-The-swiss-knife-of-JSON-manipulation). In the below example we filter for records(sentences) with strong negative sentiment:
 ```shell
-./file2json.py -n 3 1342-0.txt |\
+./file2json.py -n 3 data/1342-0.txt |\
 ./senti.py  |\
 jq 'if (.afinn_score) < -5 then . else empty  end'
 ```
@@ -37,6 +37,9 @@ This produces output similar to :
   "afinn_score": -14
 }
 ```
+
+> 📝 NOTE: If you are using Docker you will need to mount your *data* folder as a volume on your container so that *file2json.py* can access your files.
+
 ### Citation
 
 Finn Årup Nielsen, "A new ANEW: evaluation of a word list for sentiment analysis in microblogs", Proceedings of the ESWC2011 Workshop on 'Making Sense of Microposts': Big things come in small packages. Volume 718 in CEUR Workshop Proceedings: 93-98. 2011 May. Matthew Rowe, Milan Stankovic, Aba-Sah Dadzie, Mariann Hardey (editors)
