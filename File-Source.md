@@ -1,8 +1,16 @@
-The *'file2json.py'* script is a source script that converts a single or multiple text files to JSON formatted understood by other scripts of nlphose. 
-For example if we want to run a nlphose pipeline on a text file called *'abcd.txt'*, the command to do that will look something like this:
+The *'file2json.py'* script is a source script that converts a single or multiple text files to JSON formatted understood by other scripts of nlphose.
 
+---
+
+> 📝 NOTE: If you are using Docker you will need to mount your data folder as a volume on your container like shown below, so that this script can access your files :
+  ```shell
+  docker run  -v /home/data:/usr/src/app/nlphose/scripts/data  --rm -it code2k13/nlphose:latest
+  ```
+---
+ 
+For example if we want to run a nlphose pipeline on a text file called *'abcd.txt'*, the command to do that will look something like this:
 ```shell
-./file2json.py -n 3 abcd.txt |\
+./file2json.py -n 3 data/abcd.txt |\
 ./xformer.py --pipeline question-answering --param 'what he eating ?' |\
 jq 'if (.xfrmr_question_answering.score) > 0.80 then {"text":.text,"answer":.xfrmr_question_answering.answer} else empty end'
 ```
@@ -11,13 +19,13 @@ We can also run a nlphose pipeline on multiple files by using unix style file pa
 
 Process all files in a folder with *'.txt'* extension :
 ```shell
-./file2json.py -n 3 *.txt |\
+./file2json.py -n 3 data/*.txt |\
 ./xformer.py --pipeline question-answering --param 'what he eating ?' |\
 ```
 
 Process all text files in a folder starting with *'rfc'* :
 ```shell
-./file2json.py -n 3 rfc*.txt |\
+./file2json.py -n 3 data/rfc*.txt |\
 ./xformer.py --pipeline question-answering --param 'what he eating ?' |\
 ```
 
