@@ -2,7 +2,7 @@ The *'chunk.py' script extracts chunks using [NLTK's regex based chunking](https
 
 Sample usage:
 ```shell
-./file2json.py -n 3 1342-0.txt |\
+./file2json.py -n 3 data/1342-0.txt |\
 ./chunk.py  observation '{<JJ>|<NN?>*<NN>}'
 ```
 
@@ -36,7 +36,7 @@ Here is a sample output for the above command:
 
 Example where *chunk.py* is used twice usage:
 ```shell
-./file2json.py -n 3 1342-0.txt |\
+./file2json.py -n 3 data/1342-0.txt |\
 ./chunk.py  adj_noun '{<JJ><NN>}' |\
 ./chunk.py  vb_noun '{<VB><NN>}' 
 ```
