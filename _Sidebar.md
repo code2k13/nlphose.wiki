@@ -31,5 +31,3 @@
 
 ### [Monitoring Performance](https://github.com/code2k13/nlphose/wiki/Monitoring-Progress)
 
-
-### Extending
