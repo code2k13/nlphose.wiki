@@ -1,11 +1,15 @@
-Make sure you are in the */scripts/ folder ( **NOT required when using Docker**)  :
+Make sure you are in the */scripts/ folder  before executing below examples ( **NOT required when using Docker**)  :
   ```shell
   cd nlphose/scripts
   chmod +x *.py
   ```
 
 ***
-
+📌 Perform Named Entity Detection on all text files inside the data folder:
+```shell
+./file2json.py -n 3 data/*.txt |\
+./entity.py
+```
 
 📌 Get positive tweets containing term netflix (AFINN) :
 ```shell
