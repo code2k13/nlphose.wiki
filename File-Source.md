@@ -1,4 +1,4 @@
-The *'file2json.py'* script is a source script that converts a single or multiple text files to JSON formatted understood by other scripts of nlphose.
+The *'file2json.py'* script is a source script that converts a single or multiple text files to the JSON format understood by other scripts of nlphose.
 
 ---
 
