@@ -22,9 +22,10 @@
 * [Zero shot Classification (Transformers)](https://github.com/code2k13/nlphose/wiki/Zero-Shot-Classification)
 
 ### Sinks
-* SQlite 
 * File
-* Stdin
+* [Elasticsearch](https://github.com/code2k13/nlphose/wiki/Elasticsearch-Sink)
+
+ 
 
 ### [Stopping the Pipeline](https://github.com/code2k13/nlphose/wiki/Stopping-the-pipeline)
 
