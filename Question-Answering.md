@@ -21,7 +21,7 @@ Sample usage:
 ./xformer.py --pipeline question-answering --param 'what did he eat ?' |\
 jq 'if (.xfrmr_question_answering.score) > 0.80 then . else empty end'
 ```
-> In the above example we are also using *'jq'* to filter the output JSON records to only include where the score is high.
+> In the above example we are also using *'jq'* to filter the output, so as to only include high scoring records in the final output.
 
 Sample output for the above command
 ```json
