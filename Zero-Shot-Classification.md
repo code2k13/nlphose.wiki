@@ -16,7 +16,7 @@ Sample usage:
 ./file2json.py -n 1 data/1342-0.txt |\
 ./xformer.py --pipeline zero-shot-classification --param 'sad#happy#angry'
 ```
-> In the above example we are also using *'jq'* to filter the output JSON records to only include where the score is high.
+ 
 
 Sample output for the above command
 ```json
