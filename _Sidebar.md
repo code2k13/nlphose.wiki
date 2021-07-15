@@ -20,6 +20,7 @@
 * [Sentiment Analysis (Transformers)](https://github.com/code2k13/nlphose/wiki/Sentiment-Analysis-(Transformers))
 * [Question Answering (Transformers)](https://github.com/code2k13/nlphose/wiki/Question-Answering)
 * [Zero shot Classification (Transformers)](https://github.com/code2k13/nlphose/wiki/Zero-Shot-Classification)
+* [Filtering and Transforming JSON streams (jq)](https://github.com/code2k13/nlphose/wiki/jq-:-The-swiss-knife-of-JSON-manipulation)
 
 ### Sinks
 * [File](https://github.com/code2k13/nlphose/wiki/File-Sink)
