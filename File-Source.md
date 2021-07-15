@@ -20,13 +20,13 @@ We can also run a nlphose pipeline on multiple files by using unix style file pa
 Process all files in a folder with *'.txt'* extension :
 ```shell
 ./file2json.py -n 3 data/*.txt |\
-./xformer.py --pipeline question-answering --param 'what he eating ?' |\
+./xformer.py --pipeline question-answering --param 'what he eating ?' 
 ```
 
 Process all text files in a folder starting with *'rfc'* :
 ```shell
 ./file2json.py -n 3 data/rfc*.txt |\
-./xformer.py --pipeline question-answering --param 'what he eating ?' |\
+./xformer.py --pipeline question-answering --param 'what he eating ?' 
 ```
 
 Text files can be large, so this scripts creates multiple JSON records from a single file. The first parameter to *'file2json.py'*  is number of sentences per JSON record (denoted by *'-n 3'* in above example). This parameter is mandatory and controls how many sentences one JSON record will *approximately* contain. Please note that though the script tries to bundle *'n'* sentences into a JSON record, number of sentences in a record can vary because the text file is read  in a buffered manner and it is hard to predict sentence boundaries.
