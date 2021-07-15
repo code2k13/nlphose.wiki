@@ -19,7 +19,7 @@ Here are some examples on how to use it with nplhose scripts.
 ... | jq 'if (.xfrmr_sentiment_analysis[0].label) == "POSITIVE" then .text else empty  end'
 ```
 
-📌Return name entities of type 'WORK_OF_ART' where (AFINN) sentiment analysis score is greater than 5'
+📌Return name entities of type 'WORK_OF_ART' where (AFINN) sentiment analysis score is greater than 5
 ```shell
 ... | jq 'if (.afinn_score) > 5 then .entities|.[]| select(.label == "WORK_OF_ART") | .entity else empty end'
 ```
