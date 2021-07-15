@@ -12,7 +12,7 @@ OR
 ```shell
 docker run code2k13/nlphose:latest  /bin/bash -c "twint -s netflix | ./twint2json.py |./senti.py" > myfile.txt
 ```
-> Note the use of *>* in the above command, the script *es.sh* runs outside of the container, on the host machine !
+> Note the use of *>* in the above command, the script *es.sh* runs outside of the container, on the host machine ! If you want to do this inside the container, then you should mount a local folder as a volume on the container.
 
 If you are *NOT* using Docker, you can simply use:
 
