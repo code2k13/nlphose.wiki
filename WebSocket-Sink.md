@@ -6,6 +6,17 @@ docker run  -p <host_port>:3000 --rm -it code2k13/nlphose:latest
 
 > ⚠️ If you plan to use this in a production setup consider using a **reverse proxy with authentication**. For development consider using ngrok or ssh tunneling. Also note that 'CORS' is always enabled on the server, which means you an directly connect to this server from a web browser.
 
+Before piping input to this script ensure that the input follows [line delimited JSON format](https://en.wikipedia.org/wiki/JSON_streaming). If you are piping output of *'jq'*  to this script, use the 'compact format' (-c) :
+
+```shell
+twint -s thunderstorm |\
+./twint2json.py |\
+./entity.py |\
+./xformer.py --pipeline question-answering --param 'where did it happen ?' |\
+jq  -c 'if (.xfrmr_question_answering.score) > 0.80 then . else empty end' | ./ws.js
+```
+
+
 By default when you use the WebSocket sink  it starts a server on port 3000 and serves a default *'index.html'* page which looks like this:
 
 ![](https://raw.githubusercontent.com/code2k13/nlphose/main/docs/images/nlphose_ws.png)
