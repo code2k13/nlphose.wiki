@@ -25,6 +25,7 @@
 ### Sinks
 * [File](https://github.com/code2k13/nlphose/wiki/File-Sink)
 * [Elasticsearch](https://github.com/code2k13/nlphose/wiki/Elasticsearch-Sink)
+* [WebSocket Sink](https://github.com/code2k13/nlphose/wiki/WebSocket-Sink)
 
  
 
