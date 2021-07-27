@@ -1,4 +1,6 @@
-The Elasticsearch sink is basically a simple technique to ingest the output of a nlphose pipleline to an Elasticsearch instance. You can create a simple shell script say called *'es.sh'* , which reads line by line from stdin and uses *'curl'* to ingest data to Elasticsearch.
+Creating custom sinks is easy. All you need to do is write a program in your favorite programming language, that reads line delimited JSON from *'stdin'* and saves it to a data store. In the below example we will create a custom sink called 'ElasticSearch Sink'
+
+The ElasticSearch sink is basically a simple technique to ingest the output of a nlphose pipleline to an Elasticsearch instance. You can create a simple shell script say called *'es.sh'* , which reads line by line from stdin and uses *'curl'* to ingest data to Elasticsearch.
 
 Here is what the *'es.sh'* file may look like:
 
