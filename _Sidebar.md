@@ -23,9 +23,9 @@
 * [Filtering and Transforming JSON streams (jq)](https://github.com/code2k13/nlphose/wiki/jq-:-The-swiss-knife-of-JSON-manipulation)
 
 ### Sinks
-* [File](https://github.com/code2k13/nlphose/wiki/File-Sink)
-* [Elasticsearch](https://github.com/code2k13/nlphose/wiki/Elasticsearch-Sink)
+* [File Sink](https://github.com/code2k13/nlphose/wiki/File-Sink)
 * [WebSocket Sink](https://github.com/code2k13/nlphose/wiki/WebSocket-Sink)
+* [Writing Custom Sinks](https://github.com/code2k13/nlphose/wiki/Custom-Sinks)
 
  
 
