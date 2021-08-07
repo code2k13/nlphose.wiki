@@ -21,9 +21,10 @@ Prerequisites
 
 Execute the below commands to install everything that is required.
 ```shell
+git clone https://github.com/code2k13/nlphose
+cd nlphose
 pip install -r requirements.txt
 python -m spacy download en_core_web_sm
-git clone https://github.com/code2k13/nlphose
 ```
 
 If jq is not installed on your system, you will need to install it aswell
