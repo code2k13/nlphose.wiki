@@ -9,6 +9,7 @@
 ### [Architecture](https://github.com/code2k13/nlphose/wiki/Architecture-of-nlphose)
 
 ### Sources
+* [Kafka Source](https://github.com/code2k13/nlphose/wiki/Kafka-Source)
 * [File Source](https://github.com/code2k13/nlphose/wiki/File-Source)
 * [Twitter Source](https://github.com/code2k13/nlphose/wiki/Twitter-Source)
 
