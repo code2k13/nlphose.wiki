@@ -1,9 +1,5 @@
 Nlphose enables creation of complex NLP pipelines in seconds using a set of simple command line tools. You can perform multiple operation on text like NER, Sentiment Analysis, Chunking, Language Identification, Q&A, 0-shot Classification and more by executing a single command in the terminal. It works on static files or as well as stream of text.
 
-Here is a gif illustrating what it can do :
-
-![nlphose](https://github.com/code2k13/nlphose/raw/main/whatisnlphose.gif)
-
 ### [Introduction](https://github.com/code2k13/nlphose/wiki/Home)
 
 ### [Installing](https://github.com/code2k13/nlphose/wiki/Installing)
@@ -35,7 +31,9 @@ Here is a gif illustrating what it can do :
 * [WebSocket Sink](https://github.com/code2k13/nlphose/wiki/WebSocket-Sink)
 * [Writing Custom Sinks](https://github.com/code2k13/nlphose/wiki/Custom-Sinks)
 
- 
+### Handling BigData
+* [Scaling Nlphose pipelines using Kafka and Kubernetes](https://ashishware.com/2021/12/12/scalablenlp/)
+* [Executing Nlphose pipelines in PySpark](https://ashishware.com/2022/01/23/PysparkNlphose/) 
 
 ### [Stopping the Pipeline](https://github.com/code2k13/nlphose/wiki/Stopping-the-pipeline)
 
